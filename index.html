@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oshadhini Wanuththara - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+
+
+<body>
+    <nav class="navbar">
+    <div class="nav-container">
+
+        <!-- Logo / Profile -->
+        <div class="nav-brand">
+            <a href="#home">
+                <img src="assets/image.jpeg" alt="Profile Photo" class="nav-profile-image">
+            </a>
+            <span class="nav-name">Oshadhini</span>
+        </div>
+
+        <!-- Navigation Links -->
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#certification">Certifications</a></li>
+            <li><a href="#achievements">Achievements</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <!-- Mobile Menu Button -->
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-controls="navMenu" aria-expanded="false" type="button">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    </div>
+</nav>
+
+<section id="home" class="hero">
+    <div class="hero-container">
+
+        <!-- LEFT: IMAGE -->
+        <div class="hero-image">
+            <div class="image-wrapper">
+                <img src="assets/image.jpeg" alt="Oshadhini Wanuththara">
+            </div>
+        </div>
+
+        <!-- RIGHT: CONTENT -->
+        <div class="hero-content">
+            <h1>
+    <span class="greeting">Hi, I'm</span><br>
+    <span class="typing-name"></span>
+    </h1>
+
+    <h3 class="typing-role"></h3>
+
+            <div class="hero-buttons">
+                <a href="#contact" class="btn primary-btn">Get In Touch</a>
+                <a href="https://drive.google.com/file/d/1oznr61_0J1x0nr-69onikGSAdBoPVs8h/view?usp=drive_link" class="btn secondary-btn" target="_blank" rel="noopener noreferrer" referrerpolicy="strict-origin-when-cross-origin">View CV</a>
+            </div>
+
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/oshadhini-wanuththara/" target="_blank">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="https://github.com/oshadi99wanuththara" target="_blank">
+                    <i class="fab fa-github"></i>
+                </a>
+
+                
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <section id="about" class="about">
+    <div class="about-container">
+
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-card">
+
+            <p>  I am an undergraduate at Rajarata University of Sri Lanka with a strong interest in Information Technology and Software Quality Assurance. I am a motivated and enthusiastic learner who is committed to developing both technical and professional skills. I enjoy problem-solving, learning new concepts, and working collaboratively to achieve goals. </p>
+
+            <p>  Through my academic studies and projects, I have gained knowledge in software testing, system analysis, and information systems. I am dedicated to continuous learning and personal growth, and I strive to apply my knowledge effectively while maintaining high standards of responsibility, integrity, and teamwork. </p>
+
+            <p>  My goal is to build a successful career in the IT industry, contribute to innovative solutions, and continuously expand my skills and expertise.</p>
+        </div>
+    </div>
+</section>
+
+
+
+<section class="certification" id="certification">
+    <h2 class="section-title">Certifications</h2>
+
+    <div class="slider-container">
+
+        <button class="slider-btn prev" onclick="slideLeft()">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+
+        <div class="cert-scroll" id="certSlider">
+
+            <!-- Card -->
+            <div class="cert-card">
+                <div class="cert-image">
+                <img src="assets/download2.jpg" alt="Data Analysis Essentials">
+            </div>
+                <h3>Introduction to Software Quality Assurance</h3>
+                <p>University of Moratuwa - CODL</p>
+            </div>
+
+            <div class="cert-card">
+                <div class="cert-image">
+                <img src="assets/download3.png" alt="Data Analysis Essentials">
+            </div>
+                <h3>Data Analysis Essentials</h3>
+                <p>Cisco Networking Academy</p>
+            </div>
+
+
+            <div class="cert-card">
+                <div class="cert-image">
+                <img src="assets/download2.jpg" alt="Data Analysis Essentials">
+            </div>
+                <h3>Foundation of Project Management</h3>
+                <p>University of Moratuwa - CODL</p>
+            </div>
+
+            <div class="cert-card">
+                <div class="cert-image">
+                <img src="assets/download2.jpg" alt="Data Analysis Essentials">
+            </div>
+                <h3>Project Scope & Schedule Management</h3>
+                <p>University of Moratuwa - CODL</p>
+            </div>
+
+            <div class="cert-card">
+                <div class="cert-image">
+                <img src="assets/download2.jpg" alt="Data Analysis Essentials">
+            </div>
+                <h3>Agile Project Management</h3>
+                <p>University of Moratuwa - CODL</p>
+            </div>
+
+            <div class="cert-card">
+                <div class="cert-image">
+                <img src="assets/download2.jpg" alt="Data Analysis Essentials">
+            </div>
+                <h3>Programming in Python</h3>
+                <p>University of Moratuwa</p>
+            </div>
+
+            <div class="cert-card">
+                <div class="cert-image">
+                <img src="assets/download2.jpg" alt="Data Analysis Essentials">
+            </div>
+                <h3>Web Design for Beginners</h3>
+                <p>University of Moratuwa</p>
+            </div>
+
+            <div class="cert-card">
+                <div class="cert-image">
+                <img src="assets/download2.jpg" alt="Data Analysis Essentials">
+            </div>
+                <h3>Frontend Web Development</h3>
+                <p>University of Moratuwa</p>
+            </div>
+
+            <div class="cert-card">
+                <div class="cert-image">
+                <img src="assets/download2.jpg" alt="Data Analysis Essentials">
+            </div>
+                <h3>Data Science Introduction</h3>
+                <p>University of Moratuwa</p>
+            </div>
+
+            
+        </div>
+
+        <button class="slider-btn next" onclick="slideRight()">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+
+    </div>
+</section>
+
+
+<section id="projects" class="projects">
+
+    <div class="container">
+        <h2 class="section-title">Projects</h2>
+
+        <div class="project-slider-container">
+
+            <button class="project-btn prev" onclick="projectSlideLeft()">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+
+            <div class="projects-slider" id="projectSlider">
+
+                <!-- Project 1 -->
+                <div class="project-card">
+
+                    <div class="project-image">
+                        <img src="assets/top.jpeg" alt="Skin Analysis">
+                    </div>
+
+                    <div class="project-content">
+                        <h3>Facial Skin Damage Analysis (Team-Glow Geniuses)</h3>
+
+                        <p>
+                            AI-driven segmentation and personalized skincare recommendation system.
+                        </p>
+
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">MySQL</span>
+                        </div>
+
+                        <p class="project-note">
+                            Top 10 Project - Project Carnival 2025
+                        </p>
+                    </div>
+
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+
+                    <div class="project-image">
+                        <img src="assets/image5.png" alt="Cafe Website">
+                    </div>
+                    <div class="project-content">
+                        <h3>Travel Guide Website</h3>
+
+                        <p>
+                            Interactive travel guide built using HTML, CSS and JavaScript.
+                        </p>
+
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+
+                    <div class="project-image">
+                        <img src="assets/image1.png" alt="Cafe Website">
+                    </div>
+
+                    <div class="project-content">
+                        <h3>Cafe Website</h3>
+
+                        <p>
+                            Modern responsive cafe website with interactive UI.
+                        </p>
+
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="assets/image6.png" alt="Cafe Website">
+                    </div>
+
+                    
+
+                    <div class="project-content">
+                        <h3>Urban Food Website</h3>
+
+                        <p>
+                            Responsive online marketplace connecting customers with fresh local products and handmade goods.
+                        </p>
+
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="assets/image7.jpg" alt="Cafe Website">
+                    </div>
+
+                    
+
+                    <div class="project-content">
+                        <h3>Diabetes Prediction System</h3>
+
+                        <p>
+                            Machine learning-based system for predicting diabetes risk.
+                        </p>
+
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Machine Learning</span>
+                            
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <button class="project-btn next" onclick="projectSlideRight()">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+    
+   
+<section id="skills" class="skills">
+    <div class="container">
+        <h2 class="section-title">Skills</h2>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <h3>Programming Languages</h3>
+                <div class="skill-tags">
+                    <span>C</span>
+                    <span>C++</span>
+                    <span>Python</span>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <h3>Web Technologies</h3>
+                <div class="skill-tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <h3>Graphic Designing</h3>
+                <div class="skill-tags">
+                    <span>Canva</span>
+                    <span>Figma</span>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <h3>Mobile Development</h3>
+                <div class="skill-tags">
+                    <span>Android Studio</span>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <h3>Database</h3>
+                <div class="skill-tags">
+                    <span>MySQL</span>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <h3>Microsoft Office</h3>
+                <div class="skill-tags">
+                    <span>Word</span>
+                    <span>Excel</span>
+                    <span>PowerPoint</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+  <section id="achievements" class="achievements">
+    <div class="container">
+        <h2 class="section-title">Achievements</h2>
+
+        <!-- Slider Controls -->
+        <div class="slider-wrapper">
+
+            <button class="arrow left" onclick="slide(-1)">&#10094;</button>
+
+            <div class="achievements-slider" id="slider">
+
+                <div class="achievement-card" onclick="openModal(this)">
+                    <img src="assets/image3.jpeg">
+                    <h3>Badminton Team Member</h3>
+                    <p>Faculty of Applied Science Team.</p>
+                </div>
+
+                <div class="achievement-card" onclick="openModal(this)">
+                    <img src="assets/image2.jpeg">
+                    <h3>Netball Team Member</h3>
+                    <p>Faculty Sports Team Member.</p>
+                </div>
+
+                <div class="achievement-card" onclick="openModal(this)">
+                    <img src="assets/image4.jpeg">
+                    <h3>Gavel Club Member</h3>
+                    <p>Public speaking & leadership club.</p>
+                </div>
+
+                <div class="achievement-card" onclick="openModal(this)">
+                    <img src="assets/exhi.jpeg">
+                    <h3>Exhibited Final Year Project</h3>
+                    <p>Presented Final Year Project at EXTRU Exhibition 2026 (Faculty of Technology)</p>
+                </div>
+               <div class="achievement-card" onclick="openModal(this)">
+                    <img src="assets/image8.jpeg">
+                    <h3>Speaker at FASExplorer 2025</h3>
+                    <p>An educational exhibition organized by the Faculty of Applied Sciences</p>
+                </div>
+               
+
+            </div>
+
+            <button class="arrow right" onclick="slide(1)">&#10095;</button>
+        </div>
+    </div>
+</section>
+
+<!-- MODAL -->
+<div id="modal" class="modal" onclick="closeModal()">
+    <div class="modal-content">
+        <img id="modalImg">
+        <h3 id="modalTitle"></h3>
+        <p id="modalText"></p>
+    </div>
+</div>
+
+
+   <section id="contact" class="contact">
+    <div class="container">
+
+        <h2 class="section-title">Contact</h2>
+        <p class="contact-subtitle">Let’s connect and build something great together</p>
+
+        <div class="contact-wrapper">
+
+            <!-- FORM -->
+            <form class="contact-form" id="contactForm">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" rows="6" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+
+            <!-- INFO -->
+            <div class="contact-info">
+
+                <div class="info-box">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <p>oshadhiniwanuththara@email.com</p>
+                    </div>
+                </div>
+
+                <div class="info-box">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <h4>Phone</h4>
+                        <p>+94 769897736</p>
+                    </div>
+                </div>
+
+                <div class="info-box">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Location</h4>
+                        <p>Pothuhera, Kurunegala</p>
+                    </div>
+                </div>
+
+                <!-- SOCIAL -->
+                <div class="socials">
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <p>© 2026 Oshadhini Wanuththara. All rights reserved.</p>
+</footer>
+
+    <script src="script.js"></script>
+
+ 
+    
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    // TEXTS
+    const nameText = "Oshadhini Wanuththara";
+
+    const roleText =
+`IT Undergraduate | Aspiring Quality Assurance, Business Analyst & Data Analyst |Passionate about delivering reliable software, improving business processes,and turning data into actionable insights.`;
+
+    // ELEMENTS
+    const nameEl = document.querySelector(".typing-name");
+    const roleEl = document.querySelector(".typing-role");
+
+    let i = 0;
+    let j = 0;
+
+    // TYPE NAME FIRST
+    function typeName() {
+        if (i < nameText.length) {
+            nameEl.innerHTML += nameText.charAt(i);
+            i++;
+            setTimeout(typeName, 120);
+        } else {
+            nameEl.classList.add("no-cursor");
+            setTimeout(typeRole, 500);
+        }
+    }
+
+    // TYPE ROLE SECOND
+    function typeRole() {
+        if (j < roleText.length) {
+            roleEl.innerHTML += roleText.charAt(j);
+            j++;
+            setTimeout(typeRole, 25);
+        } else {
+            roleEl.classList.add("no-cursor");
+        }
+    }
+
+    typeName();
+});
+
+
+</script>
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
